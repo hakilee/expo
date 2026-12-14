@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Compose semantics",
+    "slug": "compose-semantics-sample",
+    "version": "1.0.0",
+    "android": {
+      "package": "dev.example.semanticscheck"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Compose image",
+    "slug": "compose-image-sample",
+    "version": "1.0.0",
+    "android": {
+      "package": "dev.example.imagecheck"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ]
+  }
+}
