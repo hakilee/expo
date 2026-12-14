@@ -20,3 +20,5 @@ Each phase starts with a different, uncached URL. In the concurrent phase the se
 | Extra requests for a subsequent call | 0 | 0 |
 
 These results are from Robolectric API 29 with native graphics. The sum counts each distinct returned bitmap once using `allocationByteCount`. It does not measure peak app memory or other temporary allocations.
+
+Gradle reports: [before](./before.png) and [after](./after.png) [the change](https://github.com/hakilee/expo/commit/465a9c5189da557b3fa55dc9af015ad5d12fe982).
